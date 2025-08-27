@@ -1,0 +1,166 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'poppins',sans-serif;
+    padding-top: 20px;
+    background-color: #F9F6F9;
+}
+
+span {
+    cursor: pointer;
+}
+
+h3 {
+    font-size: 2em;
+}
+
+
+
+header nav {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+}
+
+.logo {
+    width: 50px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #2f2f2f;
+    display: flex;
+    align-items: center;
+}
+
+header nav a h1 {
+    display: inline-block;
+    text-transform: uppercase;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+}
+
+header nav li {
+    display: inline-block;
+    margin-right: 50px;
+}
+
+header li img {
+    width: 20px;
+}
+
+
+
+main {
+    background-color: #fff;
+}
+
+
+main .fruits {
+    padding: 50px 200px 0;
+}
+
+.fruits .up {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.fruits .card {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    margin-bottom: 50px;
+}
+
+.card .title {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.fruits span {
+    margin: 43px 0;
+    padding: 10px 30px;
+    background-color: black;
+    color: #fff;
+    display: inline-block;
+}
+
+.fruits span:hover {
+    background-color: white;
+    color: black;
+    border: solid 1px black;
+}
+
+.imag1, .imag2, .imag3 {
+    height: 173px;
+    display: flex;
+    justify-content: center;
+}
+
+.imag1 {
+    align-items: end;
+}
+
+.imag1 img {
+    width: 60%;
+}
+
+.imag2 {
+    align-items: start;
+}
+
+.imag2 img {
+    width: 25%;
+}
+
+.imag3 img {
+    width: 65%;
+    height: 119%;
+}
+
+
+
+main .tabl {
+    padding: 0 180px 50px;
+}
+
+table {
+    width: 100%;
+    padding: 30px;
+}
+table th {
+    text-align: start;
+    font-size: 1.5em;
+    font-weight: normal;
+    width: 30%;
+}
+
+td img {
+    width: 13%;
+}
+
+#diff {
+    font-size: 1.3em;
+}
+
+#sub {
+    background-color: #FF692E;
+    color: #fff;
+    display: inline;
+    padding: 5px 30px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background-color: #F0F0F0;
+    padding: 20px;
+}

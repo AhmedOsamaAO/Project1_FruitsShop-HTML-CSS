@@ -1,0 +1,157 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'poppins',sans-serif;
+    padding-top: 20px;
+    background-color: #F9F6F9;
+}
+
+span {
+    cursor: pointer;
+}
+
+h3 {
+    font-size: 2em;
+}
+
+
+
+header nav {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+}
+
+.logo {
+    width: 50px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #2f2f2f;
+    display: flex;
+    align-items: center;
+}
+
+header nav a h1 {
+    display: inline-block;
+    text-transform: uppercase;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+}
+
+header nav li {
+    display: inline-block;
+    margin-right: 50px;
+}
+
+header li img {
+    width: 20px;
+}
+
+
+
+main {
+    background-color: #fff;
+}
+
+main .services {
+    padding: 70px 0;
+    text-align: center;
+    /* min-height: 100vh; */
+}
+
+h3 {
+    font-size: 2em;
+}
+
+.services .cards {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.services .card {
+    width: 335px;
+    height: 315px;
+    margin-right: 30px;
+    box-shadow: 0px 0px 1px;
+    padding: 15px 10px;
+    cursor: pointer;
+}
+
+.services .card:hover {
+    box-shadow: 0px 0px 3px;
+    border-top: solid 7px orangered;
+}
+
+.services .card img {
+    width: 50px;
+    padding-top: 30px;
+}
+
+.services .card span {
+    display: inline-block;
+    padding: 10px;
+    color: #FF692E;
+    font-size: 1.3em;
+}
+
+.read {
+    background-color: black;
+    color: white;
+    padding: 10px 30px;
+}
+
+.read:hover {
+    background-color: white;
+    color: black;
+    border: solid 1px black;
+}
+
+
+main .tabl {
+    padding: 0 180px 50px;
+}
+
+table {
+    width: 100%;
+    padding: 30px;
+}
+table th {
+    text-align: start;
+    font-size: 1.5em;
+    font-weight: normal;
+    width: 30%;
+}
+
+td img {
+    width: 13%;
+}
+
+#diff {
+    font-size: 1.3em;
+}
+
+#sub {
+    background-color: #FF692E;
+    color: #fff;
+    display: inline;
+    padding: 5px 30px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background-color: #F0F0F0;
+    padding: 20px;
+}
